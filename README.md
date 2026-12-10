@@ -183,6 +183,12 @@ Courier New 9pt，字符宽 0.6em   → 每行 89 个字符（中文算 2 个）
 
 ## 🤖 当 AI 技能用
 
+### 在线直接试用
+
+如果暂时不在本地搭环境或手动打包，可以直接[在线打开软著模板填写与导出工作区](https://socialistic.ai/zh/skill/ruanzhu-kit-36c7ce?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)，免账号与 API 密钥即可上传源码和 Word 模板核对材料。需要说明：在线导出 PDF 仍依赖运行环境具备文档编辑能力；若改用上方的零依赖 Node CLI 路线，则需 Node 18+ 与 Chrome/Chromium 131+。工具不代写说明书与表单正文，提交前请结合[避坑清单](#️-别踩的坑)自行核对。
+
+[![试用 软著模板填写与导出](https://socialistic.ai/api/embed/ruanzhu-kit-36c7ce?lang=zh)](https://socialistic.ai/zh/skill/ruanzhu-kit-36c7ce?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=badge)
+
 ### 上传到只支持两级目录的 Skill 平台
 
 在仓库目录运行：
