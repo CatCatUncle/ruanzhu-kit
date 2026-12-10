@@ -68,6 +68,12 @@ npx github:CatCatUncle/ruanzhu-kit all     # both PDFs + a form checklist, then 
 
 ## Use it as an AI agent skill
 
+### Try online in your browser
+
+If you want to try the `SKILL.md` Word-template workflow right away without cloning or packing locally, you can [open the Software Copyright Template Filling workspace online](https://socialistic.ai/en/skill/ruanzhu-kit-36c7ce?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink) with no account or API key required. Exporting PDF from `.doc` templates requires document-editing support, while the zero-dependency Node CLI above requires Node 18+ and Chrome/Chromium 131+. Write the manual and form descriptions yourself.
+
+[![Try Software Copyright Template Filling and Export on Socialistic](https://socialistic.ai/api/embed/ruanzhu-kit-36c7ce?lang=en)](https://socialistic.ai/en/skill/ruanzhu-kit-36c7ce?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=badge)
+
 For platforms limited to two directory levels, run `npm run pack:skill` and upload
 `../ruanzhu-kit.skill.zip`. It contains `SKILL.md` at the ZIP root, the two original Word templates, and
 helpers for filling them in WPS/Word before exporting PDF, with at most one directory below the root. Use
